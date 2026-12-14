@@ -9,7 +9,7 @@
 
 | No. | Nama Anggota | NIM |
 |---|---|---|
-| 1. | Difta Alzne Sakhi | 23083010051 |
+| 1. | Difta Alzne Sakhi | 23083010061 |
 | 2. | Azizah Zalfa Assyadida | 23083010064 |
 
 ## 2. Pembagian Kontribusi Anggota
