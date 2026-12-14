@@ -1,0 +1,4 @@
+Model,Silhouette,Davies-Bouldin,Calinski-Harabasz
+K-Means tanpa PCA,0.3632,1.1211,449.4513
+K-Means++ dengan PCA,0.4396,0.8957,699.8715
+AHC dengan PCA,0.4295,0.9239,635.6654

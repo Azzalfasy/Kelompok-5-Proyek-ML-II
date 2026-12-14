@@ -1,0 +1,5 @@
+run_id,experiment_type,model,preprocessing,n_clusters,parameters,silhouette,DBI,CHI,n_iterations,sample_fraction,mean_ARI,std_ARI,min_ARI,max_ARI,status,notes
+1,Clustering,K-Means tanpa PCA,StandardScaler,3,"init=k-means++, random_state=42",0.3632,1.1211,449.4513,,,,,,,success,Baseline menggunakan lima fitur terstandardisasi.
+2,Clustering,K-Means++ dengan PCA,StandardScaler + PCA,3,"n_components=3, init=k-means++, random_state=42",0.4396,0.8957,699.8715,,,,,,,success,Model akhir dengan tiga komponen utama.
+3,Clustering,AHC dengan PCA,StandardScaler + PCA,3,"linkage=ward, metric=euclidean",0.4295,0.9239,635.6654,,,,,,,success,Metode pembanding menggunakan pendekatan hierarkis.
+4,Stability,K-Means++ dengan PCA,StandardScaler + PCA,3,Subsampling without replacement,,,,100.0,0.8,0.9808,0.0162,0.9399,1.0,success,Stabilitas model akhir menggunakan 811 observasi per iterasi.
